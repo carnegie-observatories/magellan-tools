@@ -14,7 +14,7 @@ Click the tool you want to read about:
 ## Installation
 
 ```
-  pip  install   git+https://github.com/carlos-lco/magellan-tools
+  pip  install   git+https://github.com/carnegie-observatories/magellan-tools
 ```
 
 ---
